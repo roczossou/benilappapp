@@ -1,0 +1,202 @@
+[
+  {
+    "model": "services.caracteristique",
+    "pk": 1,
+    "fields": {
+      "service": 1,
+      "texte": "Mentorat par des experts confirmés"
+    }
+  },
+  {
+    "model": "services.caracteristique",
+    "pk": 2,
+    "fields": {
+      "service": 1,
+      "texte": "Coaching entrepreneurial personnalisé"
+    }
+  },
+  {
+    "model": "services.caracteristique",
+    "pk": 3,
+    "fields": {
+      "service": 1,
+      "texte": "Accès au réseau d'experts et partenaires"
+    }
+  },
+  {
+    "model": "services.caracteristique",
+    "pk": 4,
+    "fields": {
+      "service": 1,
+      "texte": "Espaces de travail et ressources matérielles"
+    }
+  },
+  {
+    "model": "services.caracteristique",
+    "pk": 5,
+    "fields": {
+      "service": 1,
+      "texte": "Mise en relation avec investisseurs"
+    }
+  },
+  {
+    "model": "services.caracteristique",
+    "pk": 6,
+    "fields": {
+      "service": 2,
+      "texte": "Flex desk à la journée ou au mois"
+    }
+  },
+  {
+    "model": "services.caracteristique",
+    "pk": 7,
+    "fields": {
+      "service": 2,
+      "texte": "Bureaux privés pour équipes"
+    }
+  },
+  {
+    "model": "services.caracteristique",
+    "pk": 8,
+    "fields": {
+      "service": 2,
+      "texte": "Salles de réunion équipées"
+    }
+  },
+  {
+    "model": "services.caracteristique",
+    "pk": 9,
+    "fields": {
+      "service": 2,
+      "texte": "WiFi haut débit & fibre optique"
+    }
+  },
+  {
+    "model": "services.caracteristique",
+    "pk": 10,
+    "fields": {
+      "service": 2,
+      "texte": "Communauté active & networking"
+    }
+  },
+  {
+    "model": "services.caracteristique",
+    "pk": 11,
+    "fields": {
+      "service": 3,
+      "texte": "Développement web & mobile"
+    }
+  },
+  {
+    "model": "services.caracteristique",
+    "pk": 12,
+    "fields": {
+      "service": 3,
+      "texte": "Marketing digital & community management"
+    }
+  },
+  {
+    "model": "services.caracteristique",
+    "pk": 13,
+    "fields": {
+      "service": 3,
+      "texte": "Design graphique & multimédia"
+    }
+  },
+  {
+    "model": "services.caracteristique",
+    "pk": 14,
+    "fields": {
+      "service": 3,
+      "texte": "Intelligence artificielle & automatisation"
+    }
+  },
+  {
+    "model": "services.caracteristique",
+    "pk": 15,
+    "fields": {
+      "service": 3,
+      "texte": "Formations intra-entreprise sur mesure"
+    }
+  },
+  {
+    "model": "services.caracteristique",
+    "pk": 16,
+    "fields": {
+      "service": 4,
+      "texte": "Audit digital & diagnostic SI"
+    }
+  },
+  {
+    "model": "services.caracteristique",
+    "pk": 17,
+    "fields": {
+      "service": 4,
+      "texte": "Stratégie de transformation numérique"
+    }
+  },
+  {
+    "model": "services.caracteristique",
+    "pk": 18,
+    "fields": {
+      "service": 4,
+      "texte": "AMOA & assistance à maîtrise d'ouvrage"
+    }
+  },
+  {
+    "model": "services.caracteristique",
+    "pk": 19,
+    "fields": {
+      "service": 4,
+      "texte": "Conduite du changement & formation"
+    }
+  },
+  {
+    "model": "services.caracteristique",
+    "pk": 20,
+    "fields": {
+      "service": 4,
+      "texte": "Schéma directeur informatique"
+    }
+  },
+  {
+    "model": "services.caracteristique",
+    "pk": 21,
+    "fields": {
+      "service": 5,
+      "texte": "Co-idéation et validation du concept"
+    }
+  },
+  {
+    "model": "services.caracteristique",
+    "pk": 22,
+    "fields": {
+      "service": 5,
+      "texte": "Développement du MVP produit"
+    }
+  },
+  {
+    "model": "services.caracteristique",
+    "pk": 23,
+    "fields": {
+      "service": 5,
+      "texte": "Stratégie go-to-market"
+    }
+  },
+  {
+    "model": "services.caracteristique",
+    "pk": 24,
+    "fields": {
+      "service": 5,
+      "texte": "Structuration juridique & financière"
+    }
+  },
+  {
+    "model": "services.caracteristique",
+    "pk": 25,
+    "fields": {
+      "service": 5,
+      "texte": "BENILAB devient cofondateur"
+    }
+  }
+]

@@ -1,0 +1,67 @@
+[
+  {
+    "model": "services.service",
+    "pk": 1,
+    "fields": {
+      "titre": "Incubation de Startups",
+      "slug": "incubation-startups",
+      "description_courte": "Accompagnement structuré de l'idée au lancement",
+      "description_longue": "Accompagnement structuré des porteurs de projets innovants, de l'idée au lancement. Mentorat, coaching, ressources et réseau d'experts pour transformer votre vision en entreprise viable.\n\nNotre programme d'incubation vous offre un cadre professionnel, un accès à des experts du domaine, et un réseau de partenaires pour accélérer votre croissance.",
+      "tarif_min": 50000,
+      "tarif_max": 500000,
+      "is_active": true
+    }
+  },
+  {
+    "model": "services.service",
+    "pk": 2,
+    "fields": {
+      "titre": "Coworking Space",
+      "slug": "coworking-space",
+      "description_courte": "Espace de travail collaboratif équipé à Lokossa",
+      "description_longue": "Espace de travail collaboratif équipé au cœur de Lokossa. Bureaux flexibles, salles de réunion, WiFi haut débit et communauté active d'entrepreneurs.\n\nIdéal pour les freelances, startups, télétravailleurs et entrepreneurs cherchant un environnement professionnel stimulant sans les contraintes d'un bail commercial.",
+      "tarif_min": 5000,
+      "tarif_max": 150000,
+      "is_active": true
+    }
+  },
+  {
+    "model": "services.service",
+    "pk": 3,
+    "fields": {
+      "titre": "Formation aux Métiers du Numérique",
+      "slug": "formation-metiers-numerique",
+      "description_courte": "Programmes certifiants en développement, marketing, design et IA",
+      "description_longue": "Programmes certifiants en développement web, marketing digital, design, IA et automatisation. En présentiel et en ligne, adaptés au marché africain.\n\nDe l'initiation aux certifications professionnelles, nous formons les talents de demain aux métiers les plus demandés du numérique.",
+      "tarif_min": 25000,
+      "tarif_max": 300000,
+      "is_active": true
+    }
+  },
+  {
+    "model": "services.service",
+    "pk": 4,
+    "fields": {
+      "titre": "Consulting & Transformation Digitale",
+      "slug": "consulting-transformation-digitale",
+      "description_courte": "Audit, stratégie et accompagnement sur mesure",
+      "description_longue": "Audit scoré, stratégie digitale et accompagnement sur mesure pour entreprises et institutions en transformation numérique.\n\nNous vous guidons de l'analyse de votre situation actuelle à l'implémentation de solutions adaptées, en passant par la formation de vos équipes.",
+      "tarif_min": 100000,
+      "tarif_max": 1000000,
+      "is_active": true
+    }
+  },
+  {
+    "model": "services.service",
+    "pk": 5,
+    "fields": {
+      "titre": "Startup Studio",
+      "slug": "startup-studio",
+      "description_courte": "Co-création de startups de A à Z",
+      "description_longue": "Nous co-créons des startups de A à Z : idéation, développement produit, go-to-market et structuration. BENILAB est cofondateur et s'engage aux côtés de l'entrepreneur.\n\nDu concept initial au produit sur le marché, nous mettons notre expertise technique et business à votre service en tant que partenaire de long terme.",
+      "tarif_min": 0,
+      "tarif_max": 0,
+      "is_active": true
+    }
+  }
+]

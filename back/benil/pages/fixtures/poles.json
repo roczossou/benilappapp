@@ -1,0 +1,127 @@
+[
+  {
+    "model": "pages.pole",
+    "pk": 1,
+    "fields": {
+      "titre": "Incubation de Startups",
+      "slug": "incubation-de-startups",
+      "numero": "01",
+      "description": "Accompagnement structuré des porteurs de projets innovants, de l'idée au lancement. Mentorat, coaching, ressources et réseau d'experts.",
+      "icone": "Rocket",
+      "couleur": "#1B7EA0",
+      "badge_couleur": "bg-blue-100 text-blue-700 border-blue-200",
+      "badge_texte": "De l'idée au lancement",
+      "caracteristiques": [
+        "Mentorat par des experts confirmés",
+        "Coaching entrepreneurial personnalisé",
+        "Accès au réseau d'experts et partenaires",
+        "Espaces de travail et ressources matérielles",
+        "Mise en relation avec investisseurs"
+      ],
+      "tags": ["Mentorat", "Coaching", "Réseau d'experts"],
+      "cible": "Porteurs de projets innovants, entrepreneurs débutants",
+      "order": 1,
+      "is_active": true
+    }
+  },
+  {
+    "model": "pages.pole",
+    "pk": 2,
+    "fields": {
+      "titre": "Coworking Space",
+      "slug": "coworking-space",
+      "numero": "02",
+      "description": "Espace de travail collaboratif équipé à Lokossa. Bureaux flexibles, salles de réunion, WiFi haut débit et communauté active d'entrepreneurs.",
+      "icone": "Building",
+      "couleur": "#475569",
+      "badge_couleur": "bg-slate-100 text-slate-700 border-slate-200",
+      "badge_texte": "Espace collaboratif équipé",
+      "caracteristiques": [
+        "Flex desk à la journée ou au mois",
+        "Bureaux privés pour équipes",
+        "Salles de réunion équipées",
+        "WiFi haut débit & fibre optique",
+        "Communauté active & networking"
+      ],
+      "tags": ["Flex desk", "Bureaux privés", "Salles de réunion"],
+      "cible": "Freelances, startups, télétravailleurs, entrepreneurs",
+      "order": 2,
+      "is_active": true
+    }
+  },
+  {
+    "model": "pages.pole",
+    "pk": 3,
+    "fields": {
+      "titre": "Formation aux Métiers du Numérique",
+      "slug": "formation-metiers-numerique",
+      "numero": "03",
+      "description": "Programmes certifiants en développement web, marketing digital, design, IA et automatisation. En présentiel et en ligne.",
+      "icone": "GraduationCap",
+      "couleur": "#16A34A",
+      "badge_couleur": "bg-green-100 text-green-700 border-green-200",
+      "badge_texte": "Programmes certifiants",
+      "caracteristiques": [
+        "Développement web & mobile",
+        "Marketing digital & community management",
+        "Design graphique & multimédia",
+        "Intelligence artificielle & automatisation",
+        "Formations intra-entreprise sur mesure"
+      ],
+      "tags": ["Dev web", "Marketing", "IA & Agents", "AfriLaunch"],
+      "cible": "Étudiants, professionnels, entreprises, tous niveaux",
+      "order": 3,
+      "is_active": true
+    }
+  },
+  {
+    "model": "pages.pole",
+    "pk": 4,
+    "fields": {
+      "titre": "Consulting & Transformation Digitale",
+      "slug": "consulting-transformation-digitale",
+      "numero": "04",
+      "description": "Audit scoré, stratégie digitale et accompagnement sur mesure pour entreprises et institutions en transformation numérique.",
+      "icone": "Briefcase",
+      "couleur": "#4F46E5",
+      "badge_couleur": "bg-indigo-100 text-indigo-700 border-indigo-200",
+      "badge_texte": "Audit & stratégie digitale",
+      "caracteristiques": [
+        "Audit digital & diagnostic SI",
+        "Stratégie de transformation numérique",
+        "AMOA & assistance à maîtrise d'ouvrage",
+        "Conduite du changement & formation",
+        "Schéma directeur informatique"
+      ],
+      "tags": ["Audit digital", "Stratégie", "Transformation"],
+      "cible": "PME, institutions, administrations, entreprises",
+      "order": 4,
+      "is_active": true
+    }
+  },
+  {
+    "model": "pages.pole",
+    "pk": 5,
+    "fields": {
+      "titre": "Startup Studio",
+      "slug": "startup-studio",
+      "numero": "05",
+      "description": "Nous co-créons des startups de A à Z : idéation, développement produit, go-to-market et structuration. BENILAB est cofondateur.",
+      "icone": "Lightbulb",
+      "couleur": "#EA580C",
+      "badge_couleur": "bg-orange-100 text-orange-700 border-orange-200",
+      "badge_texte": "Co-création de startups",
+      "caracteristiques": [
+        "Co-idéation et validation du concept",
+        "Développement du MVP produit",
+        "Stratégie go-to-market",
+        "Structuration juridique & financière",
+        "BENILAB devient cofondateur"
+      ],
+      "tags": ["Co-création", "MVP", "Go-to-market"],
+      "cible": "Entrepreneurs visionnaires, porteurs d'idées innovantes",
+      "order": 5,
+      "is_active": true
+    }
+  }
+]

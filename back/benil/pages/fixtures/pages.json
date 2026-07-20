@@ -1,0 +1,86 @@
+[
+  {
+    "model": "pages.page",
+    "pk": 1,
+    "fields": {
+      "titre": "Vision BENILAB 2033",
+      "slug": "vision-2033",
+      "contenu": "Construire depuis le Mono un écosystème africain de compétences numériques, d'innovation, d'entrepreneuriat et de transformation territoriale — visible à l'échelle continentale d'ici 2033.",
+      "meta_description": "Vision 2033 de BENILAB : un écosystème africain d'innovation et de compétences numériques depuis Lokossa, Mono, Bénin.",
+      "is_published": true,
+      "updated_at": "2026-01-01T00:00:00Z"
+    }
+  },
+  {
+    "model": "pages.page",
+    "pk": 2,
+    "fields": {
+      "titre": "Mission BENILAB",
+      "slug": "mission",
+      "contenu": "Accélérer l'employabilité, l'entrepreneuriat, l'innovation, l'intelligence artificielle et la transformation digitale des jeunes africains, en combinant formation d'excellence, incubation de startups et services digitaux à impact.",
+      "meta_description": "Mission de BENILAB : accélérer l'employabilité et l'entrepreneuriat des jeunes africains via la formation, l'incubation et les services digitaux.",
+      "is_published": true,
+      "updated_at": "2026-01-01T00:00:00Z"
+    }
+  },
+  {
+    "model": "pages.page",
+    "pk": 3,
+    "fields": {
+      "titre": "Nos Valeurs",
+      "slug": "nos-valeurs",
+      "contenu": "## Innovation\nOser expérimenter, créer et penser différemment pour résoudre les défis africains.\n\n## Excellence\nViser le plus haut niveau dans chaque programme, service et interaction.\n\n## Inclusion\nMettre le numérique à portée de tous, sans barrière de genre, de milieu ou de ressources.\n\n## Impact\nMesurer notre succès à l'aune des changements concrets dans la vie des bénéficiaires.\n\n## Collaboration\nConstruire ensemble — avec les bénéficiaires, partenaires, institutions et écosystèmes.\n\n## Intégrité\nAgir avec honnêteté, transparence et responsabilité dans toutes nos actions.",
+      "meta_description": "Les 6 valeurs de BENILAB : Innovation, Excellence, Inclusion, Impact, Collaboration, Intégrité.",
+      "is_published": true,
+      "updated_at": "2026-01-01T00:00:00Z"
+    }
+  },
+  {
+    "model": "pages.page",
+    "pk": 4,
+    "fields": {
+      "titre": "4 Piliers Stratégiques",
+      "slug": "piliers-strategiques",
+      "contenu": "## Former\nDes programmes certifiants et pratiques pour acquérir des compétences numériques, entrepreneuriales et techniques adaptées au marché africain.\n\n## Incuber\nAfriLaunch, l'incubateur transversal de BENILAB, accompagne les porteurs de projets de la pré-incubation à la levée de fonds et au scaling.\n\n## Transformer\nBENILAB SERVICES SARL accompagne les entreprises, PME et organisations dans leur transformation digitale via le conseil, l'audit et les solutions sur mesure.\n\n## Impacter\nMesurer l'impact réel sur les bénéficiaires, les territoires et les écosystèmes à travers le framework MEAL — Monitoring, Évaluation, Accountability, Learning.",
+      "meta_description": "Les 4 piliers stratégiques de BENILAB : Former, Incuber, Transformer, Impacter.",
+      "is_published": true,
+      "updated_at": "2026-01-01T00:00:00Z"
+    }
+  },
+  {
+    "model": "pages.page",
+    "pk": 5,
+    "fields": {
+      "titre": "Approche Diagnostic First",
+      "slug": "approche-diagnostic-first",
+      "contenu": "## Principe fondateur\nAvant toute intervention — formation, conseil ou développement — BENILAB réalise un diagnostic approfondi pour comprendre le contexte réel, les besoins spécifiques et les contraintes de chaque bénéficiaire ou organisation.\n\n## Étape 01 — Écoute & Diagnostic\nAnalyse du contexte, identification des besoins réels et des obstacles.\n\n## Étape 02 — Plan Personnalisé\nPropositon d'un parcours ou d'une solution sur mesure alignée sur les objectifs.\n\n## Étape 03 — Mise en Œuvre Collaborative\nImplémentation avec un accompagnement continu et des points réguliers.\n\n## Étape 04 — Mesure d'Impact\nSuivi des indicateurs, évaluation des résultats et capitalisation des apprentissages.",
+      "meta_description": "L'approche Diagnostic First de BENILAB : comprendre avant d'agir pour un impact réel et durable.",
+      "is_published": true,
+      "updated_at": "2026-01-01T00:00:00Z"
+    }
+  },
+  {
+    "model": "pages.page",
+    "pk": 6,
+    "fields": {
+      "titre": "Modèle Hybride BENILAB",
+      "slug": "modele-hybride",
+      "contenu": "## BENILAB TECH HUB (Impact Social)\nEntité à vocation sociale et associative. Finance ses activités via les subventions et bailleurs (Orange Corners, IYBA-SEED, Enabel, GIZ, Union Européenne, PNUD). Porte les 7 programmes phares à destination des jeunes.\n\n## BENILAB SERVICES SARL (Commercial)\nEntité commerciale. Génère des revenus propres via le conseil, le marketing digital (BE MEDIA AI), la transformation digitale des entreprises (Digital Booster) et le développement de solutions sur mesure.\n\n## Synergie des deux entités\nLes revenus de SERVICES SARL cofinancent les programmes de TECH HUB. L'impact du TECH HUB renforce la réputation et le réseau de SERVICES SARL. Un cercle vertueux au service du territoire.",
+      "meta_description": "Le modèle hybride BENILAB : TECH HUB (impact/subventions) + SERVICES SARL (commercial) — deux entités complémentaires.",
+      "is_published": true,
+      "updated_at": "2026-01-01T00:00:00Z"
+    }
+  },
+  {
+    "model": "pages.page",
+    "pk": 7,
+    "fields": {
+      "titre": "Nos Engagements",
+      "slug": "engagements",
+      "contenu": "## Impact mesurable\nChaque action est suivie avec le framework MEAL (15 registres officiels). Nous rendons compte à nos bailleurs et bénéficiaires.\n\n## Ancrage local\nNous construisons depuis Lokossa, Mono — au service des populations de l'intérieur du Bénin, souvent oubliées des hubs urbains.\n\n## Inclusion sans barrière\nNos programmes ciblent les jeunes sans emploi, les femmes et les populations rurales. Personne n'est laissé de côté.\n\n## Excellence pédagogique\nFormateurs certifiés, approche par compétences et mentors praticiens issus du terrain.\n\n## Durabilité financière\nModèle économique hybride conçu pour ne pas dépendre d'un seul bailleur.\n\n## Vision panafricaine\n50 communes et 5 pays africains ciblés d'ici 2033.",
+      "meta_description": "Les 6 engagements de BENILAB envers ses bénéficiaires, partenaires et territoires.",
+      "is_published": true,
+      "updated_at": "2026-01-01T00:00:00Z"
+    }
+  }
+]

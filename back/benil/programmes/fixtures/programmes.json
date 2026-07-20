@@ -1,0 +1,202 @@
+[
+  {
+    "model": "programmes.programme",
+    "pk": 1,
+    "fields": {
+      "titre": "DigitalStartGo",
+      "slug": "digitalstartgo",
+      "description": "Programme complet pour entrepreneurs débutants souhaitant lancer leur présence digitale de zéro. De la création de site web à la gestion des réseaux sociaux.",
+      "duree": "4 semaines",
+      "modalite": "hybride",
+      "prix": 75000,
+      "type_programme": "accompagnement",
+      "public_cible": "Entrepreneurs débutants",
+      "objectifs": "Lancer sa présence digitale de zéro\\nCréer un site web professionnel\\nMaîtriser les réseaux sociaux\\nComprendre le marketing digital",
+      "prerequis": "Aucun prérequis technique",
+      "categorie": "Digital",
+      "image": "",
+      "is_active": true,
+      "created_at": "2025-01-01T00:00:00Z"
+    }
+  },
+  {
+    "model": "programmes.programme",
+    "pk": 2,
+    "fields": {
+      "titre": "Virtuose Business",
+      "slug": "virtuose-business",
+      "description": "Formation intensive pour entrepreneurs en activité (1-3 ans) sur les fondamentaux business et la gestion d'entreprise. Optimisez vos opérations et accélérez votre croissance.",
+      "duree": "6 semaines",
+      "modalite": "presentiel",
+      "prix": 125000,
+      "type_programme": "accompagnement",
+      "public_cible": "Entrepreneurs en activité 1-3 ans",
+      "objectifs": "Fondamentaux business et gestion d'entreprise\\nOptimisation des processus\\nGestion financière et comptable\\nStratégie de croissance",
+      "prerequis": "Avoir une entreprise en activité",
+      "categorie": "Business",
+      "image": "",
+      "is_active": true,
+      "created_at": "2025-01-01T00:00:00Z"
+    }
+  },
+  {
+    "model": "programmes.programme",
+    "pk": 3,
+    "fields": {
+      "titre": "StartupCrushLab",
+      "slug": "startupcrushlab",
+      "description": "Programme d'accélération pour startups early-stage. Validation rapide, prototypage et préparation au lancement avec mentorat intensif.",
+      "duree": "12 semaines",
+      "modalite": "hybride",
+      "prix": 250000,
+      "type_programme": "acceleration",
+      "public_cible": "Startups early-stage",
+      "objectifs": "Accélération et validation du modèle\\nPrototypage rapide\\nLean Startup et MVP\\nPréparation au lancement",
+      "prerequis": "Idée de startup ou prototype initial",
+      "categorie": "Startup",
+      "image": "",
+      "is_active": true,
+      "created_at": "2025-01-01T00:00:00Z"
+    }
+  },
+  {
+    "model": "programmes.programme",
+    "pk": 4,
+    "fields": {
+      "titre": "AfriLaunch",
+      "slug": "afrilaunch",
+      "description": "Formation IA complète pour tous niveaux : prompt engineering, agents IA, automatisation et vibe coding. Devenez autonome avec l'intelligence artificielle.",
+      "duree": "8 semaines",
+      "modalite": "en_ligne",
+      "prix": 150000,
+      "type_programme": "certification",
+      "public_cible": "Tous niveaux",
+      "objectifs": "Prompt engineering\\nCréation d'agents IA\\nAutomatisation des tâches\\nVibe coding",
+      "prerequis": "Ordinateur et connexion internet",
+      "categorie": "Tech",
+      "image": "",
+      "is_active": true,
+      "created_at": "2025-01-01T00:00:00Z"
+    }
+  },
+  {
+    "model": "programmes.programme",
+    "pk": 5,
+    "fields": {
+      "titre": "Level'Up",
+      "slug": "levelup",
+      "description": "Programme d'upskilling pour étudiants et professionnels. Maîtrisez les outils digitaux essentiels, participez à des bootcamps intensifs et obtenez des certifications reconnues.",
+      "duree": "10 semaines",
+      "modalite": "hybride",
+      "prix": 95000,
+      "type_programme": "certification",
+      "public_cible": "Étudiants & professionnels",
+      "objectifs": "Upskilling outils digitaux\\nBootcamps intensifs\\nCertifications professionnelles\\nDéveloppement de carrière",
+      "prerequis": "Connaissances de base en informatique",
+      "categorie": "Digital",
+      "image": "",
+      "is_active": true,
+      "created_at": "2025-01-01T00:00:00Z"
+    }
+  },
+  {
+    "model": "programmes.programme",
+    "pk": 6,
+    "fields": {
+      "titre": "Coder's4Africa",
+      "slug": "coders4africa",
+      "description": "Formation intensive en développement web et mobile pour jeunes développeurs. De zéro à héros en 16 semaines avec des projets concrets.",
+      "duree": "16 semaines",
+      "modalite": "presentiel",
+      "prix": 200000,
+      "type_programme": "certification",
+      "public_cible": "Jeunes développeurs",
+      "objectifs": "Développement web full-stack\\nDéveloppement mobile\\nBases de données\\nDéploiement et DevOps",
+      "prerequis": "Logique de programmation de base",
+      "categorie": "Coding",
+      "image": "",
+      "is_active": true,
+      "created_at": "2025-01-01T00:00:00Z"
+    }
+  },
+  {
+    "model": "programmes.programme",
+    "pk": 7,
+    "fields": {
+      "titre": "GeekCoding4Kids",
+      "slug": "geekcoding4kids",
+      "description": "Initiation à la programmation pour enfants de 8 à 16 ans. Apprenez la logique, Scratch, et découvrez la robotique de manière ludique.",
+      "duree": "8 semaines",
+      "modalite": "presentiel",
+      "prix": 50000,
+      "type_programme": "accompagnement",
+      "public_cible": "Enfants 8-16 ans",
+      "objectifs": "Initiation à la logique\\nProgrammation Scratch\\nIntroduction à la robotique\\nPensée algorithmique",
+      "prerequis": "Aucun - ouvert à tous",
+      "categorie": "Coding",
+      "image": "",
+      "is_active": true,
+      "created_at": "2025-01-01T00:00:00Z"
+    }
+  },
+  {
+    "model": "programmes.programme",
+    "pk": 8,
+    "fields": {
+      "titre": "SheTech",
+      "slug": "shetech",
+      "description": "Programme dédié aux femmes et filles : coding, entrepreneuriat tech et leadership numérique. Encourager la participation féminine dans la tech.",
+      "duree": "12 semaines",
+      "modalite": "hybride",
+      "prix": 75000,
+      "type_programme": "accompagnement",
+      "public_cible": "Femmes & filles",
+      "objectifs": "Coding et développement web\\nEntrepreneuriat tech\\nLeadership numérique\\nRéseautage féminin",
+      "prerequis": "Aucun prérequis",
+      "categorie": "Inclusion",
+      "image": "",
+      "is_active": true,
+      "created_at": "2025-01-01T00:00:00Z"
+    }
+  },
+  {
+    "model": "programmes.programme",
+    "pk": 9,
+    "fields": {
+      "titre": "AgriBoost",
+      "slug": "agriboost",
+      "description": "Programme spécialisé pour agripreneurs : e-commerce agricole, digitalisation de la chaîne de valeur et accès aux marchés.",
+      "duree": "8 semaines",
+      "modalite": "hybride",
+      "prix": 85000,
+      "type_programme": "accompagnement",
+      "public_cible": "Agripreneurs",
+      "objectifs": "E-commerce agricole\\nDigitalisation chaîne de valeur\\nAccès aux marchés numériques\\nOutils de gestion agricole",
+      "prerequis": "Activité dans le secteur agricole",
+      "categorie": "Agritech",
+      "image": "",
+      "is_active": true,
+      "created_at": "2025-01-01T00:00:00Z"
+    }
+  },
+  {
+    "model": "programmes.programme",
+    "pk": 10,
+    "fields": {
+      "titre": "Digital Booster",
+      "slug": "digital-booster",
+      "description": "Formation pratique pour commerçants traditionnels : WhatsApp Business, Canva, automatisation des ventes et présence en ligne.",
+      "duree": "4 semaines",
+      "modalite": "presentiel",
+      "prix": 45000,
+      "type_programme": "accompagnement",
+      "public_cible": "Commerçants traditionnels",
+      "objectifs": "Maîtrise de WhatsApp Business\\nCréation de visuels avec Canva\\nAutomatisation des ventes\\nPrésence digitale locale",
+      "prerequis": "Téléphone smartphone",
+      "categorie": "Digital",
+      "image": "",
+      "is_active": true,
+      "created_at": "2025-01-01T00:00:00Z"
+    }
+  }
+]

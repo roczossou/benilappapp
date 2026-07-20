@@ -1,0 +1,130 @@
+[
+  {
+    "model": "services.technologie",
+    "pk": 1,
+    "fields": {
+      "service": 1,
+      "nom": "Mentorat"
+    }
+  },
+  {
+    "model": "services.technologie",
+    "pk": 2,
+    "fields": {
+      "service": 1,
+      "nom": "Coaching"
+    }
+  },
+  {
+    "model": "services.technologie",
+    "pk": 3,
+    "fields": {
+      "service": 1,
+      "nom": "Réseau d'experts"
+    }
+  },
+  {
+    "model": "services.technologie",
+    "pk": 4,
+    "fields": {
+      "service": 2,
+      "nom": "Flex desk"
+    }
+  },
+  {
+    "model": "services.technologie",
+    "pk": 5,
+    "fields": {
+      "service": 2,
+      "nom": "Bureaux privés"
+    }
+  },
+  {
+    "model": "services.technologie",
+    "pk": 6,
+    "fields": {
+      "service": 2,
+      "nom": "Salles de réunion"
+    }
+  },
+  {
+    "model": "services.technologie",
+    "pk": 7,
+    "fields": {
+      "service": 3,
+      "nom": "Dev web"
+    }
+  },
+  {
+    "model": "services.technologie",
+    "pk": 8,
+    "fields": {
+      "service": 3,
+      "nom": "Marketing"
+    }
+  },
+  {
+    "model": "services.technologie",
+    "pk": 9,
+    "fields": {
+      "service": 3,
+      "nom": "IA & Agents"
+    }
+  },
+  {
+    "model": "services.technologie",
+    "pk": 10,
+    "fields": {
+      "service": 3,
+      "nom": "AfriLaunch"
+    }
+  },
+  {
+    "model": "services.technologie",
+    "pk": 11,
+    "fields": {
+      "service": 4,
+      "nom": "Audit digital"
+    }
+  },
+  {
+    "model": "services.technologie",
+    "pk": 12,
+    "fields": {
+      "service": 4,
+      "nom": "Stratégie"
+    }
+  },
+  {
+    "model": "services.technologie",
+    "pk": 13,
+    "fields": {
+      "service": 4,
+      "nom": "Transformation"
+    }
+  },
+  {
+    "model": "services.technologie",
+    "pk": 14,
+    "fields": {
+      "service": 5,
+      "nom": "Co-création"
+    }
+  },
+  {
+    "model": "services.technologie",
+    "pk": 15,
+    "fields": {
+      "service": 5,
+      "nom": "MVP"
+    }
+  },
+  {
+    "model": "services.technologie",
+    "pk": 16,
+    "fields": {
+      "service": 5,
+      "nom": "Go-to-market"
+    }
+  }
+]

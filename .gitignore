@@ -1,0 +1,55 @@
+# ── Python / Django ────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+.eggs/
+*.egg
+
+# Environnements virtuels
+venv/
+.venv/
+env/
+
+# Django
+back/benil/db.sqlite3
+back/benil/media/
+back/benil/staticfiles/
+back/benil/*.log
+
+# Secrets — NE JAMAIS COMMITTER
+back/.env
+back/benil/.env
+
+# ── Node / React ───────────────────────────────────────────────────
+node_modules/
+benilab/node_modules/
+benilab/dist/
+benilab/.env.local
+benilab/.env.development.local
+benilab/.env.test.local
+benilab/.env.production.local
+# .env.production est commité intentionnellement (ne contient pas de secrets)
+
+# ── Archives / fichiers parasites ─────────────────────────────────
+*.zip
+
+# ── OS ─────────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+
+# ── IDE ────────────────────────────────────────────────────────────
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# ── Logs ──────────────────────────────────────────────────────────
+*.log
+logs/
