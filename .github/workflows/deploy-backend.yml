@@ -1,0 +1,33 @@
+name: Deploy backend (FTP)
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "back/**"
+      - ".github/workflows/deploy-backend.yml"
+  workflow_dispatch:
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Deploy back/ via FTP
+        uses: SamKirkland/FTP-Deploy-Action@v4.3.5
+        with:
+          server: ${{ secrets.FTP_SERVER }}
+          username: ${{ secrets.FTP_USERNAME }}
+          password: ${{ secrets.FTP_PASSWORD }}
+          local-dir: back/
+          server-dir: public_html/benilab.co/back/
+          exclude: |
+            **/__pycache__/**
+            **/*.pyc
+            **/.env
+            back/benil/db.sqlite3
+            back/benil/media/**
+            back/benil/staticfiles/**
+            **/.DS_Store

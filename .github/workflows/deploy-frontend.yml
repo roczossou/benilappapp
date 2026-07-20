@@ -1,0 +1,42 @@
+name: Deploy frontend (FTP)
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "benilab/**"
+      - ".github/workflows/deploy-frontend.yml"
+  workflow_dispatch:
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+          cache-dependency-path: benilab/package-lock.json
+
+      - name: Install dependencies
+        working-directory: benilab
+        run: npm ci
+
+      - name: Build
+        working-directory: benilab
+        run: npm run build
+
+      - name: Deploy dist/ via FTP
+        uses: SamKirkland/FTP-Deploy-Action@v4.3.5
+        with:
+          server: ${{ secrets.FTP_SERVER }}
+          username: ${{ secrets.FTP_USERNAME }}
+          password: ${{ secrets.FTP_PASSWORD }}
+          local-dir: benilab/dist/
+          server-dir: public_html/benilab.co/
+          exclude: |
+            **/.DS_Store
