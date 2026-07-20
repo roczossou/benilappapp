@@ -11,6 +11,7 @@ import {
   faGraduationCap,
   faHandsHelping,
 } from "@fortawesome/free-solid-svg-icons";
+import logo from "../assets/logo.png";
 
 const navigation = [
   { name: "Tableau de bord", href: "", icon: faHome },
@@ -61,11 +62,8 @@ const Sidebar = () => {
     <div className="w-64 bg-[#0A0F17] border-r border-[#202C3C] flex flex-col  h-full z-20">
       <div className="p-5 border-b border-[#202C3C]">
         <div className="flex items-center gap-3">
-          <div className="w-10 h-10 rounded-full bg-primary flex items-center justify-center">
-            <span className="text-white font-bold text-sm">BL</span>
-          </div>
+          <img src={logo} alt="Bénilab Services" className="h-10 w-auto" />
           <div>
-            <h1 className="font-bold text-white">BENILAB</h1>
             <p className="text-xs text-primary">Administration</p>
           </div>
         </div>

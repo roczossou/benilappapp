@@ -1,6 +1,7 @@
 import { useState } from "react";
 import { NavLink, Link, useNavigate } from "react-router-dom";
 import { useAuthStore } from "../stores/authStore";
+import logo from "../assets/logo.png";
 
 const Header = () => {
   const [isOpen, setIsOpen] = useState(false);
@@ -55,13 +56,7 @@ const Header = () => {
           <div className="flex items-center justify-between h-16 lg:h-20">
             {/* Logo */}
             <Link to="/" className="flex items-center gap-3 z-50">
-              <div className="w-10 h-10 rounded-full bg-[#2D9BD2] flex items-center justify-center shadow-md">
-                <span className="text-white font-bold text-sm">BL</span>
-              </div>
-              <div className="flex flex-col leading-tight">
-                <span className="font-bold text-base text-white">BENILAB</span>
-                <span className="text-xs font-medium text-[#2D9BD2]">SERVICES</span>
-              </div>
+              <img src={logo} alt="Bénilab Services" className="h-10 w-auto" />
             </Link>
 
             {/* Navigation Desktop */}

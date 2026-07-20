@@ -1,3 +1,4 @@
+import logo from "../assets/logo.png";
 
 const Footer = () => {
   return (
@@ -8,19 +9,7 @@ const Footer = () => {
             {/* Logo et infos */}
             <div className="lg:col-span-1">
               <div className="flex items-center gap-3 mb-5">
-                <div className="w-11 h-11 rounded-full bg-[#2D9BD2] flex items-center justify-center shadow-lg flex-shrink-0">
-                  <span className="text-white font-bold text-sm font-heading">
-                    BL
-                  </span>
-                </div>
-                <div className="flex flex-col leading-tight">
-                  <span className="font-bold text-base text-white font-heading tracking-tight">
-                    BENILAB
-                  </span>
-                  <span className="text-xs font-medium text-[#2D9BD2] tracking-widest">
-                    TECH HUB · SERVICES
-                  </span>
-                </div>
+                <img src={logo} alt="Bénilab Services" className="h-11 w-auto" />
               </div>
               <p className="text-sm text-slate-400 leading-relaxed mb-5">
                 Écosystème africain d'innovation, d'entrepreneuriat et de formation numérique —
