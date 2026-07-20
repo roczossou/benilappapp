@@ -4,6 +4,7 @@ import { useAuthStore } from "../stores/authStore";
 
 const Header = () => {
   const [isOpen, setIsOpen] = useState(false);
+  const [isMoreOpen, setIsMoreOpen] = useState(false);
   const { isAuthenticated, user, logout } = useAuthStore();
   const navigate = useNavigate();
 
@@ -22,22 +23,29 @@ const Header = () => {
         : "text-[#DCE0E5] hover:text-[#2D9BD2] hover:bg-[#202C3C]" // Style Normal
     }`;
 
-  // Liens de navigation centraux
+  // Liens de navigation centraux (desktop)
   const navLinks = [
     { name: "Accueil", path: "/", end: true },
-    { name: "Services", path: "/services" },
-    {
-      name: "Pôles d'expertise",
-      path: "/poles",
-      hasIcon: true,
-    },
-    { name: "Programmes", path: "/programmes" },
-    { name: "Formations", path: "/formations" },
     { name: "Projets", path: "/projets" },
     { name: "À Propos", path: "/a-propos" },
     { name: "Blog", path: "/blog" },
     { name: "Bénévolat", path: "/benevolat" },
     { name: "Contact", path: "/contact" },
+  ];
+
+  // Regroupés sous l'onglet "Plus" pour économiser de la place
+  const moreLinks = [
+    { name: "Services", path: "/services" },
+    { name: "Pôles d'expertise", path: "/poles" },
+    { name: "Programmes", path: "/programmes" },
+    { name: "Formations", path: "/formations" },
+  ];
+
+  // Menu mobile : tout à plat, dans un ordre logique
+  const mobileLinks = [
+    navLinks[0],
+    ...moreLinks,
+    ...navLinks.slice(1),
   ];
 
   return (
@@ -57,7 +65,7 @@ const Header = () => {
             </Link>
 
             {/* Navigation Desktop */}
-            <nav className="hidden lg:flex items-center gap-0.5">
+            <nav className="hidden lg:flex items-center gap-0.5 min-w-max whitespace-nowrap">
               {navLinks.map((link) => (
                 <NavLink
                   key={link.path}
@@ -67,25 +75,66 @@ const Header = () => {
                 >
                   <span className="flex items-center gap-1.5">
                     {link.name}
-                    {link.hasIcon && (
-                      <svg
-                        className="h-3.5 w-3.5 transition-transform duration-200"
-                        fill="none"
-                        stroke="currentColor"
-                        viewBox="0 0 24 24"
-                        aria-hidden="true"
-                      >
-                        <path
-                          d="m6 9 6 6 6-6"
-                          strokeWidth="2"
-                          strokeLinecap="round"
-                          strokeLinejoin="round"
-                        ></path>
-                      </svg>
-                    )}
                   </span>
                 </NavLink>
               ))}
+
+              {/* Onglet "Plus" (regroupe Services, Pôles, Programmes, Formations) */}
+              <div
+                className="relative"
+                onMouseEnter={() => setIsMoreOpen(true)}
+                onMouseLeave={() => setIsMoreOpen(false)}
+              >
+                <button
+                  type="button"
+                  onClick={() => setIsMoreOpen((prev) => !prev)}
+                  className="px-3 py-2 rounded-md text-sm font-medium transition-all duration-200 text-[#DCE0E5] hover:text-[#2D9BD2] hover:bg-[#202C3C] flex items-center gap-1.5"
+                  aria-haspopup="true"
+                  aria-expanded={isMoreOpen}
+                >
+                  Plus
+                  <svg
+                    className={`h-3.5 w-3.5 transition-transform duration-200 ${
+                      isMoreOpen ? "rotate-180" : ""
+                    }`}
+                    fill="none"
+                    stroke="currentColor"
+                    viewBox="0 0 24 24"
+                    aria-hidden="true"
+                  >
+                    <path
+                      d="m6 9 6 6 6-6"
+                      strokeWidth="2"
+                      strokeLinecap="round"
+                      strokeLinejoin="round"
+                    ></path>
+                  </svg>
+                </button>
+
+                {isMoreOpen && (
+                  <div className="absolute left-0 top-full pt-2 min-w-max">
+                    <div className="bg-[#121A26] border border-[#243042] rounded-md shadow-lg py-1.5 flex flex-col min-w-[180px]">
+                      {moreLinks.map((link) => (
+                        <NavLink
+                          key={link.path}
+                          to={link.path}
+                          end={link.end}
+                          onClick={() => setIsMoreOpen(false)}
+                          className={({ isActive }) =>
+                            `px-4 py-2 text-sm font-medium whitespace-nowrap transition-colors ${
+                              isActive
+                                ? "text-[#2D9BD2] font-semibold"
+                                : "text-[#DCE0E5] hover:text-[#2D9BD2] hover:bg-[#202C3C]"
+                            }`
+                          }
+                        >
+                          {link.name}
+                        </NavLink>
+                      ))}
+                    </div>
+                  </div>
+                )}
+              </div>
             </nav>
 
             {/* Boutons Desktop (Connexion & Devis ou Profil) */}
@@ -179,7 +228,7 @@ const Header = () => {
           style={{ paddingTop: "5rem" }} // Aligne le menu mobile sous le header fixe
         >
           <nav className="flex flex-col px-6 gap-2 h-full overflow-y-auto pb-10">
-            {navLinks.map((link) => (
+            {mobileLinks.map((link) => (
               <NavLink
                 key={link.path}
                 to={link.path}
@@ -191,24 +240,7 @@ const Header = () => {
                   }`
                 }
               >
-                <span className="flex items-center gap-2">
-                  {link.name}
-                  {link.hasIcon && (
-                    <svg
-                      className="h-4 w-4"
-                      fill="none"
-                      stroke="currentColor"
-                      viewBox="0 0 24 24"
-                    >
-                      <path
-                        d="m6 9 6 6 6-6"
-                        strokeWidth="2"
-                        strokeLinecap="round"
-                        strokeLinejoin="round"
-                      ></path>
-                    </svg>
-                  )}
-                </span>
+                <span className="flex items-center gap-2">{link.name}</span>
               </NavLink>
             ))}
             
