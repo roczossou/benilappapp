@@ -1,4 +1,5 @@
 import React, { useState, useMemo } from "react";
+import { Link } from "react-router-dom";
 import { blogApi } from "../services/endpoints";
 import { useApiQuery } from "../hooks/useApi";
 
@@ -425,7 +426,7 @@ const BlogPage = () => {
                                 <p className="text-xs text-[#7B899D]">Auteur</p>
                               </div>
                             </div>
-                            <a href={`/blog/${featuredArticle.slug}`}>
+                            <Link to={`/blog/${featuredArticle.slug}`}>
                               <button className="inline-flex items-center justify-center gap-2 h-9 px-4 py-2 bg-[#2D9BD2] text-white hover:bg-[#2D9BD2]/90 font-semibold rounded-xl transition-all">
                                 Lire l'article
                                 <svg
@@ -437,7 +438,7 @@ const BlogPage = () => {
                                   <path d="M5 12h14M12 5l7 7-7 7" />
                                 </svg>
                               </button>
-                            </a>
+                            </Link>
                           </div>
                         </div>
                       </div>
@@ -554,7 +555,7 @@ const BlogPage = () => {
                               {article.author}
                             </span>
                           </div>
-                          <a href={`/blog/${article.slug}`}>
+                          <Link to={`/blog/${article.slug}`}>
                             <button className="inline-flex items-center justify-center gap-1 h-7 text-xs bg-[#2D9BD2] text-white hover:bg-[#2D9BD2]/90 font-semibold px-3 rounded-xl transition-all">
                               Lire la suite
                               <svg
@@ -566,7 +567,7 @@ const BlogPage = () => {
                                 <path d="M5 12h14M12 5l7 7-7 7" />
                               </svg>
                             </button>
-                          </a>
+                          </Link>
                         </div>
                       </div>
                     </article>
@@ -698,11 +699,11 @@ const BlogPage = () => {
                 l'Ouest.
               </p>
             </div>
-            <a href="/contact">
+            <Link to="/contact">
               <button className="inline-flex items-center justify-center gap-2 h-9 px-4 py-2 bg-[#2D9BD2] text-white hover:bg-[#2D9BD2]/90 font-semibold rounded-xl shadow-md transition-all">
                 Proposer un article
               </button>
-            </a>
+            </Link>
           </div>
         </div>
       </section>

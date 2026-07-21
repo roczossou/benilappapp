@@ -3,6 +3,17 @@ import CTA from "../components/NewsletterSection";
 import { useApiQuery } from "../hooks/useApi";
 import { programmeApi } from "../services/endpoints";
 import { Navigate, useNavigate } from "react-router-dom";
+
+// `objectifs` / `prerequis` arrivent du backend sous forme de TextField (chaîne),
+// mais les valeurs de repli locales sont des tableaux. On normalise dans les deux sens.
+const toList = (value) => {
+  if (Array.isArray(value)) return value.filter(Boolean);
+  if (typeof value !== "string") return [];
+  return value
+    .split(/\r?\n|;|•/)
+    .map((line) => line.replace(/^\s*[-*–]\s*/, "").trim())
+    .filter(Boolean);
+};
 // hea
 const ProgrammesPage = () => {
   const [activeFilter, setActiveFilter] = useState("Tous");
@@ -593,7 +604,7 @@ const ProgrammesPage = () => {
                       <div className="text-xs text-[#7B899D] mb-3">
                         {style.phaseType} ·{" "}
                         {programme.duree || "Durée variable"} ·{" "}
-                        {programme.niveau || "Tous niveaux"}
+                        {programme.modalite || "Tous niveaux"}
                       </div>
 
                       <p className="text-sm text-[#7B899D] leading-relaxed mb-4 line-clamp-2">
@@ -715,6 +726,8 @@ const ProgrammeModal = ({
   if (!programme) return null;
 
   const style = categoryStyles[programme.categorie] || categoryStyles.Default;
+  const parsed = toList(programme.objectifs);
+  const objectives = parsed.length ? parsed : style.objectives;
 
   return (
     <div className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-black/80 backdrop-blur-sm animate-in fade-in duration-200">
@@ -779,7 +792,7 @@ const ProgrammeModal = ({
 
           <div className="text-sm text-[#7B899D] mb-4">
             {style.phaseType} · {programme.duree || "3 semaines"} ·{" "}
-            {programme.niveau || "Débutant"}
+            {programme.modalite || "Présentiel"}
           </div>
 
           <p className="text-[#DCE0E5] leading-relaxed mb-6">
@@ -792,7 +805,7 @@ const ProgrammeModal = ({
               Programme
             </h3>
             <ul className="space-y-2">
-              {(programme.objectifs || style.objectives).map(
+              {objectives.map(
                 (objective, idx) => (
                   <li
                     key={idx}
@@ -839,7 +852,7 @@ const ProgrammeModal = ({
               </span>
             </div>
             <p className="text-sm text-[#7B899D]">
-              {programme.cible ||
+              {programme.public_cible ||
                 `Entrepreneurs, managers, porteurs de projets ${programme.categorie?.toLowerCase() || "business"}`}
             </p>
           </div>

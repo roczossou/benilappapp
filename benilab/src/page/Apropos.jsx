@@ -1,7 +1,51 @@
-import React, { useEffect } from "react";
+import React, { useEffect, useRef, useState } from "react";
+import { Link } from "react-router-dom";
 import { useApiQuery } from "../hooks/useApi";
 import { pageApi } from "../services/endpoints";
 import LoadingSpinner from "../components/Common/LoadingSpinner";
+
+// Révélation au scroll. Chaque élément s'observe lui-même à son montage : un
+// observateur global posé une seule fois au montage de la page raterait tout ce
+// qui est rendu après le chargement des données (la page démarre sur un loader).
+const Reveal = ({ className = "", style, children }) => {
+  const ref = useRef(null);
+  // Sans IntersectionObserver, on affiche directement plutôt que de rester masqué.
+  const [visible, setVisible] = useState(
+    () => typeof IntersectionObserver === "undefined",
+  );
+
+  useEffect(() => {
+    const el = ref.current;
+    if (!el || typeof IntersectionObserver === "undefined") return;
+
+    const observer = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            setVisible(true);
+            observer.unobserve(entry.target);
+          }
+        });
+      },
+      { threshold: 0.1, rootMargin: "0px 0px -50px 0px" },
+    );
+
+    observer.observe(el);
+    return () => observer.disconnect();
+  }, []);
+
+  return (
+    <div
+      ref={ref}
+      style={style}
+      className={`${className} transition-all duration-700 ${
+        visible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-8"
+      }`}
+    >
+      {children}
+    </div>
+  );
+};
 
 const AProposPage = () => {
   // Récupérer les pages du Livret 2025 depuis l'API
@@ -25,29 +69,6 @@ const AProposPage = () => {
   };
 
 
-
-  // Animation au scroll
-  useEffect(() => {
-    const observerOptions = {
-      threshold: 0.1,
-      rootMargin: "0px 0px -50px 0px",
-    };
-
-    const observer = new IntersectionObserver((entries) => {
-      entries.forEach((entry) => {
-        if (entry.isIntersecting) {
-          entry.target.classList.add("opacity-100", "translate-y-0");
-          entry.target.classList.remove("opacity-0", "translate-y-8");
-        }
-      });
-    }, observerOptions);
-
-    document.querySelectorAll(".animate-on-scroll").forEach((el) => {
-      observer.observe(el);
-    });
-
-    return () => observer.disconnect();
-  }, []);
 
   const stats = [
     {
@@ -831,9 +852,9 @@ const AProposPage = () => {
             <div className="hidden lg:block absolute left-1/2 -translate-x-1/2 top-0 bottom-0 w-0.5 bg-gradient-to-b from-[#2D9BD2]/20 via-[#243042] to-[#2D9BD2]/20"></div>
             <div className="space-y-8">
               {timelineEvents.map((event, idx) => (
-                <div
+                <Reveal
                   key={idx}
-                  className={`relative flex items-center gap-0 lg:gap-8 transition-all duration-700 animate-on-scroll opacity-0 translate-y-8 ${idx % 2 === 0 ? "lg:flex-row" : "lg:flex-row-reverse"}`}
+                  className={`relative flex items-center gap-0 lg:gap-8 ${idx % 2 === 0 ? "lg:flex-row" : "lg:flex-row-reverse"}`}
                   style={{ transitionDelay: `${idx * 100}ms` }}
                 >
                   <div
@@ -887,7 +908,7 @@ const AProposPage = () => {
                     </div>
                   </div>
                   <div className="hidden lg:block flex-1"></div>
-                </div>
+                </Reveal>
               ))}
             </div>
           </div>
@@ -1165,15 +1186,15 @@ const AProposPage = () => {
             rejoignez la révolution numérique et entrepreneuriale depuis le Bénin.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
-            <a
-              href="/contact"
+            <Link
+              to="/contact"
               className="inline-flex items-center justify-center gap-2 whitespace-nowrap h-11 text-base bg-gradient-to-br from-[#1C74A0] to-[#1D5672] text-white hover:opacity-90 font-bold shadow-lg shadow-[#2D9BD2]/30 px-8 rounded-xl transition-all"
             >
               {getIcon("Heart")}
               Nous contacter
-            </a>
-            <a
-              href="/formations"
+            </Link>
+            <Link
+              to="/formations"
               className="inline-flex items-center justify-center gap-2 whitespace-nowrap h-11 text-base border border-white/20 text-white bg-white/8 hover:bg-white/15 backdrop-blur-sm font-semibold px-8 rounded-xl transition-all"
             >
               <svg
@@ -1190,7 +1211,7 @@ const AProposPage = () => {
                 />
               </svg>
               Nos Formations
-            </a>
+            </Link>
           </div>
           <div className="mt-8 flex items-center justify-center gap-6 text-white/50 text-xs">
             <span className="flex items-center gap-1.5">

@@ -50,17 +50,14 @@ const ContactPage = () => {
           borderColor: "rgb(36, 48, 66)",
           borderWidth: "0px",
           borderStyle: "solid",
-          flex: "1 1 0%",
           color: "rgb(220, 224, 229)",
           fontFamily: '"Space Grotesk", "DM Sans", sans-serif',
-          fontSize: "16px",
           letterSpacing: "-0.16px",
         }}
       >
         <div
           className="min-h-screen"
           style={{
-            minHeight: "100vh",
             backgroundColor: "rgb(11, 17, 25)",
           }}
         >
@@ -68,40 +65,18 @@ const ContactPage = () => {
           <section
             className="relative py-20 md:py-28 overflow-hidden"
             style={{
-              overflow: "hidden",
-              paddingTop: "7rem",
-              paddingBottom: "7rem",
               backgroundColor: "rgb(10, 31, 41)",
               backgroundImage:
                 "radial-gradient(80% 60% at 50% -20%, rgba(28, 116, 160, 0.2) 0%, transparent 60%), radial-gradient(60% 50% at 80% 60%, rgba(249, 112, 21, 0.08) 0%, transparent 50%), radial-gradient(50% 40% at 20% 80%, rgba(27, 157, 74, 0.06) 0%, transparent 50%)",
             }}
           >
-            <div
-              className="relative max-w-5xl mx-auto px-4 sm:px-6 text-center"
-              style={{
-                position: "relative",
-                marginLeft: "auto",
-                marginRight: "auto",
-                maxWidth: "64rem",
-                paddingLeft: "1.5rem",
-                paddingRight: "1.5rem",
-                textAlign: "center",
-              }}
-            >
+            <div className="relative max-w-5xl mx-auto px-4 sm:px-6 text-center">
               <div
                 className="inline-flex items-center gap-2 rounded-full px-4 py-1.5 text-sm font-medium mb-6"
                 style={{
                   borderColor: "rgba(45, 155, 210, 0.3)",
                   borderWidth: "1px",
                   borderStyle: "solid",
-                  marginBottom: "1.5rem",
-                  display: "inline-flex",
-                  alignItems: "center",
-                  gap: "0.5rem",
-                  borderRadius: "9999px",
-                  padding: "0.375rem 1rem",
-                  fontSize: "14px",
-                  lineHeight: "1.65",
                   color: "rgb(45, 155, 210)",
                 }}
               >
@@ -112,9 +87,6 @@ const ContactPage = () => {
                 style={{
                   fontFamily: '"Space Grotesk", sans-serif',
                   letterSpacing: "-0.025em",
-                  lineHeight: "1",
-                  fontSize: "3.75rem",
-                  marginBottom: "1rem",
                   color: "rgb(255, 255, 255)",
                 }}
               >
@@ -123,11 +95,6 @@ const ContactPage = () => {
               <p
                 className="text-lg md:text-xl text-white/70 max-w-2xl mx-auto leading-relaxed"
                 style={{
-                  marginRight: "auto",
-                  marginLeft: "auto",
-                  maxWidth: "42rem",
-                  fontSize: "21px",
-                  lineHeight: "1.3",
                   color: "rgba(255, 255, 255, 0.7)",
                 }}
               >
@@ -138,26 +105,8 @@ const ContactPage = () => {
           </section>
 
           {/* Contact Cards */}
-          <section
-            className="relative z-10 max-w-6xl mx-auto px-4 sm:px-6 -mt-10"
-            style={{
-              zIndex: 10,
-              marginLeft: "auto",
-              marginRight: "auto",
-              marginTop: "-2.5rem",
-              maxWidth: "72rem",
-              paddingLeft: "1.5rem",
-              paddingRight: "1.5rem",
-            }}
-          >
-            <div
-              className="grid grid-cols-1 sm:grid-cols-3 gap-4"
-              style={{
-                display: "grid",
-                gridTemplateColumns: "repeat(3, minmax(0px, 1fr))",
-                gap: "1rem",
-              }}
-            >
+          <section className="relative z-10 max-w-6xl mx-auto px-4 sm:px-6 -mt-10">
+            <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
               {/* Location Card */}
               <div>
                 <div
@@ -167,14 +116,6 @@ const ContactPage = () => {
                     borderWidth: "1px",
                     borderStyle: "solid",
                     transition: "transform 0.25s, box-shadow 0.25s",
-                    position: "relative",
-                    display: "flex",
-                    height: "110.6px",
-                    alignItems: "flex-start",
-                    gap: "1rem",
-                    overflow: "hidden",
-                    borderRadius: "1rem",
-                    padding: "1.5rem",
                     boxShadow:
                       "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.3) 0px 1px 2px 0px",
                     backgroundColor: "rgb(11, 17, 25)",
@@ -183,26 +124,13 @@ const ContactPage = () => {
                   <div
                     className="absolute top-0 left-0 w-full h-0.5 bg-primary opacity-0 group-hover:opacity-100 transition-opacity duration-300"
                     style={{
-                      position: "absolute",
-                      left: "0px",
-                      top: "0px",
-                      height: "0.125rem",
-                      width: "100%",
                       backgroundColor: "rgb(45, 155, 210)",
-                      opacity: 0,
                       transition: "opacity 0.3s",
                     }}
                   ></div>
                   <div
                     className="shrink-0 w-12 h-12 rounded-xl flex items-center justify-center"
                     style={{
-                      display: "flex",
-                      height: "3rem",
-                      width: "3rem",
-                      flexShrink: 0,
-                      alignItems: "center",
-                      justifyContent: "center",
-                      borderRadius: "24px",
                       backgroundColor: "rgba(45, 155, 210, 0.1)",
                     }}
                   >
@@ -227,10 +155,6 @@ const ContactPage = () => {
                     <p
                       className="text-xs font-semibold uppercase tracking-wider mb-1.5"
                       style={{
-                        marginBottom: "0.375rem",
-                        fontSize: "12px",
-                        lineHeight: "1.35",
-                        fontWeight: 600,
                         textTransform: "uppercase",
                         letterSpacing: "0.05em",
                         color: "rgb(123, 137, 157)",
@@ -241,8 +165,6 @@ const ContactPage = () => {
                     <p
                       className="text-sm font-medium leading-snug"
                       style={{
-                        fontSize: "14px",
-                        lineHeight: "1.375",
                         color: "rgb(220, 224, 229)",
                       }}
                     >
@@ -251,8 +173,6 @@ const ContactPage = () => {
                     <p
                       className="text-sm font-medium leading-snug"
                       style={{
-                        fontSize: "14px",
-                        lineHeight: "1.375",
                         color: "rgb(220, 224, 229)",
                       }}
                     >
@@ -271,14 +191,6 @@ const ContactPage = () => {
                     borderWidth: "1px",
                     borderStyle: "solid",
                     transition: "transform 0.25s, box-shadow 0.25s",
-                    position: "relative",
-                    display: "flex",
-                    height: "110.6px",
-                    alignItems: "flex-start",
-                    gap: "1rem",
-                    overflow: "hidden",
-                    borderRadius: "1rem",
-                    padding: "1.5rem",
                     boxShadow:
                       "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.3) 0px 1px 2px 0px",
                     backgroundColor: "rgb(11, 17, 25)",
@@ -287,26 +199,13 @@ const ContactPage = () => {
                   <div
                     className="absolute top-0 left-0 w-full h-0.5 opacity-0 group-hover:opacity-100 transition-opacity duration-300"
                     style={{
-                      position: "absolute",
-                      left: "0px",
-                      top: "0px",
-                      height: "0.125rem",
-                      width: "100%",
                       backgroundColor: "rgb(40, 189, 95)",
-                      opacity: 0,
                       transition: "opacity 0.3s",
                     }}
                   ></div>
                   <div
                     className="shrink-0 w-12 h-12 rounded-xl flex items-center justify-center"
                     style={{
-                      display: "flex",
-                      height: "3rem",
-                      width: "3rem",
-                      flexShrink: 0,
-                      alignItems: "center",
-                      justifyContent: "center",
-                      borderRadius: "24px",
                       backgroundColor: "rgba(40, 189, 95, 0.1)",
                     }}
                   >
@@ -330,10 +229,6 @@ const ContactPage = () => {
                     <p
                       className="text-xs font-semibold uppercase tracking-wider mb-1.5"
                       style={{
-                        marginBottom: "0.375rem",
-                        fontSize: "12px",
-                        lineHeight: "1.35",
-                        fontWeight: 600,
                         textTransform: "uppercase",
                         letterSpacing: "0.05em",
                         color: "rgb(123, 137, 157)",
@@ -344,8 +239,6 @@ const ContactPage = () => {
                     <p
                       className="text-sm font-medium leading-snug"
                       style={{
-                        fontSize: "14px",
-                        lineHeight: "1.375",
                         color: "rgb(220, 224, 229)",
                       }}
                     >
@@ -354,8 +247,6 @@ const ContactPage = () => {
                     <p
                       className="text-sm font-medium leading-snug"
                       style={{
-                        fontSize: "14px",
-                        lineHeight: "1.375",
                         color: "rgb(220, 224, 229)",
                       }}
                     >
@@ -374,14 +265,6 @@ const ContactPage = () => {
                     borderWidth: "1px",
                     borderStyle: "solid",
                     transition: "transform 0.25s, box-shadow 0.25s",
-                    position: "relative",
-                    display: "flex",
-                    height: "110.6px",
-                    alignItems: "flex-start",
-                    gap: "1rem",
-                    overflow: "hidden",
-                    borderRadius: "1rem",
-                    padding: "1.5rem",
                     boxShadow:
                       "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.3) 0px 1px 2px 0px",
                     backgroundColor: "rgb(11, 17, 25)",
@@ -390,26 +273,13 @@ const ContactPage = () => {
                   <div
                     className="absolute top-0 left-0 w-full h-0.5 opacity-0 group-hover:opacity-100 transition-opacity duration-300"
                     style={{
-                      position: "absolute",
-                      left: "0px",
-                      top: "0px",
-                      height: "0.125rem",
-                      width: "100%",
                       backgroundColor: "rgb(45, 155, 210)",
-                      opacity: 0,
                       transition: "opacity 0.3s",
                     }}
                   ></div>
                   <div
                     className="shrink-0 w-12 h-12 rounded-xl flex items-center justify-center"
                     style={{
-                      display: "flex",
-                      height: "3rem",
-                      width: "3rem",
-                      flexShrink: 0,
-                      alignItems: "center",
-                      justifyContent: "center",
-                      borderRadius: "24px",
                       backgroundColor: "rgba(45, 155, 210, 0.1)",
                     }}
                   >
@@ -434,10 +304,6 @@ const ContactPage = () => {
                     <p
                       className="text-xs font-semibold uppercase tracking-wider mb-1.5"
                       style={{
-                        marginBottom: "0.375rem",
-                        fontSize: "12px",
-                        lineHeight: "1.35",
-                        fontWeight: 600,
                         textTransform: "uppercase",
                         letterSpacing: "0.05em",
                         color: "rgb(123, 137, 157)",
@@ -448,8 +314,6 @@ const ContactPage = () => {
                     <p
                       className="text-sm font-medium leading-snug"
                       style={{
-                        fontSize: "14px",
-                        lineHeight: "1.375",
                         color: "rgb(220, 224, 229)",
                       }}
                     >
@@ -462,48 +326,22 @@ const ContactPage = () => {
           </section>
 
           {/* Hours Section */}
-          <section
-            className="max-w-6xl mx-auto px-4 sm:px-6 mt-4"
-            style={{
-              marginLeft: "auto",
-              marginRight: "auto",
-              marginTop: "1rem",
-              maxWidth: "72rem",
-              paddingLeft: "1.5rem",
-              paddingRight: "1.5rem",
-            }}
-          >
+          <section className="max-w-6xl mx-auto px-4 sm:px-6 mt-4">
             <div
               className="rounded-2xl p-5 shadow-sm"
               style={{
                 borderColor: "rgb(36, 48, 66)",
                 borderWidth: "1px",
                 borderStyle: "solid",
-                borderRadius: "1rem",
-                padding: "1.25rem",
                 boxShadow:
                   "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.3) 0px 1px 2px 0px",
                 backgroundColor: "rgb(11, 17, 25)",
               }}
             >
-              <div
-                className="flex items-center gap-3 mb-4"
-                style={{
-                  marginBottom: "1rem",
-                  display: "flex",
-                  alignItems: "center",
-                  gap: "0.75rem",
-                }}
-              >
+              <div className="flex items-center gap-3 mb-4">
                 <div
                   className="w-10 h-10 rounded-xl flex items-center justify-center"
                   style={{
-                    display: "flex",
-                    height: "2.5rem",
-                    width: "2.5rem",
-                    alignItems: "center",
-                    justifyContent: "center",
-                    borderRadius: "24px",
                     backgroundColor: "rgba(40, 189, 95, 0.1)",
                   }}
                 >
@@ -528,9 +366,6 @@ const ContactPage = () => {
                   <p
                     className="text-xs font-semibold uppercase tracking-wider"
                     style={{
-                      fontSize: "12px",
-                      lineHeight: "1.35",
-                      fontWeight: 600,
                       textTransform: "uppercase",
                       letterSpacing: "0.05em",
                       color: "rgb(123, 137, 157)",
@@ -541,9 +376,6 @@ const ContactPage = () => {
                   <p
                     className="text-sm font-semibold"
                     style={{
-                      fontSize: "14px",
-                      lineHeight: "1.65",
-                      fontWeight: 600,
                       color: "rgb(220, 224, 229)",
                     }}
                   >
@@ -551,23 +383,11 @@ const ContactPage = () => {
                   </p>
                 </div>
               </div>
-              <div
-                className="grid grid-cols-1 sm:grid-cols-3 gap-3"
-                style={{
-                  display: "grid",
-                  gridTemplateColumns: "repeat(3, minmax(0px, 1fr))",
-                  gap: "0.75rem",
-                }}
-              >
+              <div className="grid grid-cols-1 sm:grid-cols-3 gap-3">
                 <div
                   className="flex items-center justify-between px-4 py-3 rounded-xl"
                   style={{
-                    display: "flex",
-                    alignItems: "center",
-                    justifyContent: "space-between",
-                    borderRadius: "24px",
                     backgroundColor: "rgba(40, 189, 95, 0.05)",
-                    padding: "0.75rem 1rem",
                     borderColor: "rgba(40, 189, 95, 0.2)",
                     borderWidth: "1px",
                     borderStyle: "solid",
@@ -576,8 +396,6 @@ const ContactPage = () => {
                   <span
                     className="text-sm font-medium"
                     style={{
-                      fontSize: "14px",
-                      lineHeight: "1.65",
                       color: "rgb(220, 224, 229)",
                     }}
                   >
@@ -586,9 +404,6 @@ const ContactPage = () => {
                   <span
                     className="text-sm font-semibold"
                     style={{
-                      fontSize: "14px",
-                      lineHeight: "1.65",
-                      fontWeight: 600,
                       color: "rgb(40, 189, 95)",
                     }}
                   >
@@ -598,12 +413,7 @@ const ContactPage = () => {
                 <div
                   className="flex items-center justify-between px-4 py-3 rounded-xl"
                   style={{
-                    display: "flex",
-                    alignItems: "center",
-                    justifyContent: "space-between",
-                    borderRadius: "24px",
                     backgroundColor: "rgba(40, 189, 95, 0.05)",
-                    padding: "0.75rem 1rem",
                     borderColor: "rgba(40, 189, 95, 0.2)",
                     borderWidth: "1px",
                     borderStyle: "solid",
@@ -612,8 +422,6 @@ const ContactPage = () => {
                   <span
                     className="text-sm font-medium"
                     style={{
-                      fontSize: "14px",
-                      lineHeight: "1.65",
                       color: "rgb(220, 224, 229)",
                     }}
                   >
@@ -622,9 +430,6 @@ const ContactPage = () => {
                   <span
                     className="text-sm font-semibold"
                     style={{
-                      fontSize: "14px",
-                      lineHeight: "1.65",
-                      fontWeight: 600,
                       color: "rgb(40, 189, 95)",
                     }}
                   >
@@ -634,12 +439,7 @@ const ContactPage = () => {
                 <div
                   className="flex items-center justify-between px-4 py-3 rounded-xl"
                   style={{
-                    display: "flex",
-                    alignItems: "center",
-                    justifyContent: "space-between",
-                    borderRadius: "24px",
                     backgroundColor: "rgba(32, 44, 60, 0.3)",
-                    padding: "0.75rem 1rem",
                     borderColor: "rgb(36, 48, 66)",
                     borderWidth: "1px",
                     borderStyle: "solid",
@@ -648,8 +448,6 @@ const ContactPage = () => {
                   <span
                     className="text-sm font-medium"
                     style={{
-                      fontSize: "14px",
-                      lineHeight: "1.65",
                       color: "rgb(220, 224, 229)",
                     }}
                   >
@@ -658,9 +456,6 @@ const ContactPage = () => {
                   <span
                     className="text-sm font-semibold"
                     style={{
-                      fontSize: "14px",
-                      lineHeight: "1.65",
-                      fontWeight: 600,
                       color: "rgb(123, 137, 157)",
                     }}
                   >
@@ -672,24 +467,8 @@ const ContactPage = () => {
           </section>
 
           {/* Form and Map Section */}
-          <section
-            className="max-w-6xl mx-auto px-4 sm:px-6 py-16 md:py-20"
-            style={{
-              marginLeft: "auto",
-              marginRight: "auto",
-              maxWidth: "72rem",
-              padding: "5rem 1.5rem",
-            }}
-          >
-            <div
-              className="grid lg:grid-cols-2 gap-10 items-start"
-              style={{
-                display: "grid",
-                alignItems: "flex-start",
-                gap: "2.5rem",
-                gridTemplateColumns: "repeat(2, minmax(0px, 1fr))",
-              }}
-            >
+          <section className="max-w-6xl mx-auto px-4 sm:px-6 py-16 md:py-20">
+            <div className="grid lg:grid-cols-2 gap-10 items-start">
               {/* Form */}
               <div
                 className="rounded-2xl shadow-sm overflow-hidden"
@@ -697,8 +476,6 @@ const ContactPage = () => {
                   borderColor: "rgb(36, 48, 66)",
                   borderWidth: "1px",
                   borderStyle: "solid",
-                  overflow: "hidden",
-                  borderRadius: "1rem",
                   boxShadow:
                     "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.3) 0px 1px 2px 0px",
                   backgroundColor: "rgb(11, 17, 25)",
@@ -711,7 +488,6 @@ const ContactPage = () => {
                     borderWidth: "0px 0px 1px",
                     borderStyle: "solid",
                     backgroundColor: "rgba(32, 44, 60, 0.2)",
-                    padding: "1.25rem 1.75rem",
                   }}
                 >
                   <h2
@@ -719,8 +495,6 @@ const ContactPage = () => {
                     style={{
                       fontFamily: '"Space Grotesk", sans-serif',
                       letterSpacing: "-0.02em",
-                      lineHeight: "1.8",
-                      fontSize: "18px",
                       color: "rgb(220, 224, 229)",
                     }}
                   >
@@ -729,9 +503,6 @@ const ContactPage = () => {
                   <p
                     className="text-sm mt-0.5"
                     style={{
-                      marginTop: "0.125rem",
-                      fontSize: "14px",
-                      lineHeight: "1.65",
                       color: "rgb(123, 137, 157)",
                     }}
                   >
@@ -745,21 +516,12 @@ const ContactPage = () => {
                     sont obligatoires
                   </p>
                 </div>
-                <form
-                  className="px-7 py-7 space-y-5"
-                  onSubmit={handleSubmit}
-                  style={{
-                    padding: "1.75rem",
-                  }}
-                >
+                <form className="px-7 py-7 space-y-5" onSubmit={handleSubmit}>
                   <div className="grid sm:grid-cols-2 gap-4">
                     <div className="space-y-1.5">
                       <label
                         className="text-sm font-medium"
                         style={{
-                          fontSize: "14px",
-                          lineHeight: "1.65",
-                          fontWeight: 500,
                           color: "rgb(220, 224, 229)",
                         }}
                       >
@@ -780,12 +542,6 @@ const ContactPage = () => {
                           transition:
                             "color 0.2s, background-color 0.2s, border-color 0.2s",
                           fontFamily: '"Space Grotesk", "DM Sans", sans-serif',
-                          fontSize: "14px",
-                          marginTop: "6px",
-                          padding: "0.25rem 0.75rem",
-                          display: "flex",
-                          height: "2.25rem",
-                          borderRadius: "10px",
                           boxShadow:
                             "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.3) 0px 1px 2px 0px",
                         }}
@@ -795,9 +551,6 @@ const ContactPage = () => {
                       <label
                         className="text-sm font-medium"
                         style={{
-                          fontSize: "14px",
-                          lineHeight: "1.65",
-                          fontWeight: 500,
                           color: "rgb(220, 224, 229)",
                         }}
                       >
@@ -818,12 +571,6 @@ const ContactPage = () => {
                           transition:
                             "color 0.2s, background-color 0.2s, border-color 0.2s",
                           fontFamily: '"Space Grotesk", "DM Sans", sans-serif',
-                          fontSize: "14px",
-                          marginTop: "6px",
-                          padding: "0.25rem 0.75rem",
-                          display: "flex",
-                          height: "2.25rem",
-                          borderRadius: "10px",
                           boxShadow:
                             "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.3) 0px 1px 2px 0px",
                         }}
@@ -835,9 +582,6 @@ const ContactPage = () => {
                       <label
                         className="text-sm font-medium"
                         style={{
-                          fontSize: "14px",
-                          lineHeight: "1.65",
-                          fontWeight: 500,
                           color: "rgb(220, 224, 229)",
                         }}
                       >
@@ -856,12 +600,6 @@ const ContactPage = () => {
                           transition:
                             "color 0.2s, background-color 0.2s, border-color 0.2s",
                           fontFamily: '"Space Grotesk", "DM Sans", sans-serif',
-                          fontSize: "14px",
-                          marginTop: "6px",
-                          padding: "0.25rem 0.75rem",
-                          display: "flex",
-                          height: "2.25rem",
-                          borderRadius: "10px",
                           boxShadow:
                             "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.3) 0px 1px 2px 0px",
                         }}
@@ -871,9 +609,6 @@ const ContactPage = () => {
                       <label
                         className="text-sm font-medium"
                         style={{
-                          fontSize: "14px",
-                          lineHeight: "1.65",
-                          fontWeight: 500,
                           color: "rgb(220, 224, 229)",
                         }}
                       >
@@ -890,12 +625,6 @@ const ContactPage = () => {
                           borderColor: "rgb(36, 48, 66)",
                           borderWidth: "1px",
                           fontFamily: '"Space Grotesk", "DM Sans", sans-serif',
-                          fontSize: "14px",
-                          marginTop: "6px",
-                          padding: "0.5rem 0.75rem",
-                          display: "flex",
-                          height: "2.25rem",
-                          borderRadius: "10px",
                           boxShadow:
                             "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.3) 0px 1px 2px 0px",
                           backgroundColor: "transparent",
@@ -945,9 +674,6 @@ const ContactPage = () => {
                     <label
                       className="text-sm font-medium"
                       style={{
-                        fontSize: "14px",
-                        lineHeight: "1.65",
-                        fontWeight: 500,
                         color: "rgb(220, 224, 229)",
                       }}
                     >
@@ -968,11 +694,7 @@ const ContactPage = () => {
                         transition:
                           "color 0.2s, background-color 0.2s, border-color 0.2s",
                         fontFamily: "inherit",
-                        fontSize: "14px",
-                        marginTop: "6px",
-                        padding: "0.5rem 0.75rem",
                         resize: "none",
-                        borderRadius: "10px",
                         backgroundColor: "rgb(11, 17, 25)",
                         color: "rgb(220, 224, 229)",
                       }}
@@ -985,18 +707,7 @@ const ContactPage = () => {
                       transition:
                         "color 0.2s, background-color 0.2s, border-color 0.2s",
                       fontFamily: '"Space Grotesk", "DM Sans", sans-serif',
-                      fontSize: "14px",
-                      fontWeight: 600,
-                      marginTop: "20px",
-                      padding: "0.5rem 1rem",
                       backgroundColor: "rgb(45, 155, 210)",
-                      display: "inline-flex",
-                      height: "2.75rem",
-                      width: "100%",
-                      alignItems: "center",
-                      justifyContent: "center",
-                      gap: "0.5rem",
-                      borderRadius: "10px",
                       color: "white",
                       cursor: "pointer",
                     }}
@@ -1033,8 +744,6 @@ const ContactPage = () => {
                     borderColor: "rgb(36, 48, 66)",
                     borderWidth: "1px",
                     borderStyle: "solid",
-                    overflow: "hidden",
-                    borderRadius: "1rem",
                     boxShadow:
                       "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.3) 0px 1px 2px 0px",
                     backgroundColor: "rgb(11, 17, 25)",
@@ -1043,11 +752,6 @@ const ContactPage = () => {
                   <div
                     className="relative h-56 flex items-center justify-center"
                     style={{
-                      position: "relative",
-                      display: "flex",
-                      height: "14rem",
-                      alignItems: "center",
-                      justifyContent: "center",
                       backgroundImage:
                         "linear-gradient(135deg, rgb(8, 21, 37) 0%, rgb(20, 37, 61) 100%)",
                     }}
@@ -1055,9 +759,6 @@ const ContactPage = () => {
                     <div
                       className="absolute inset-0 opacity-20"
                       style={{
-                        position: "absolute",
-                        inset: "0px",
-                        opacity: 0.2,
                         backgroundImage:
                           "linear-gradient(rgba(220, 224, 229, 0.3) 1px, transparent 1px), linear-gradient(90deg, rgba(220, 224, 229, 0.3) 1px, transparent 1px)",
                         backgroundSize: "32px 32px",
@@ -1066,32 +767,16 @@ const ContactPage = () => {
                     <div
                       className="absolute inset-0 opacity-10"
                       style={{
-                        position: "absolute",
-                        inset: "0px",
-                        opacity: 0.1,
                         backgroundImage:
                           "linear-gradient(45deg, transparent 40%, rgb(138, 150, 168) 41%, rgb(138, 150, 168) 59%, transparent 60%), linear-gradient(-45deg, transparent 40%, rgb(138, 150, 168) 41%, rgb(138, 150, 168) 59%, transparent 60%)",
                         backgroundSize: "80px 80px",
                       }}
                     ></div>
-                    <div
-                      className="relative flex flex-col items-center gap-3 z-10"
-                      style={{
-                        position: "relative",
-                        zIndex: 10,
-                        display: "flex",
-                        flexDirection: "column",
-                        alignItems: "center",
-                        gap: "0.75rem",
-                      }}
-                    >
+                    <div className="relative flex flex-col items-center gap-3 z-10">
                       <div className="relative">
                         <div
                           className="absolute -inset-3 rounded-full animate-ping"
                           style={{
-                            position: "absolute",
-                            inset: "-0.75rem",
-                            borderRadius: "9999px",
                             backgroundColor: "rgba(45, 155, 210, 0.2)",
                             animation:
                               "ping 1s cubic-bezier(0, 0, 0.2, 1) infinite",
@@ -1103,13 +788,6 @@ const ContactPage = () => {
                             borderColor: "rgba(45, 155, 210, 0.5)",
                             borderWidth: "2px",
                             borderStyle: "solid",
-                            position: "relative",
-                            display: "flex",
-                            height: "3.5rem",
-                            width: "3.5rem",
-                            alignItems: "center",
-                            justifyContent: "center",
-                            borderRadius: "9999px",
                             backgroundColor: "rgba(45, 155, 210, 0.25)",
                           }}
                         >
@@ -1136,9 +814,6 @@ const ContactPage = () => {
                           className="text-white font-bold text-sm"
                           style={{
                             fontFamily: '"Space Grotesk", sans-serif',
-                            fontSize: "14px",
-                            lineHeight: "1.65",
-                            fontWeight: 700,
                             color: "rgb(255, 255, 255)",
                           }}
                         >
@@ -1147,9 +822,6 @@ const ContactPage = () => {
                         <p
                           className="text-white/60 text-xs mt-0.5"
                           style={{
-                            marginTop: "0.125rem",
-                            fontSize: "12px",
-                            lineHeight: "1.35",
                             color: "rgba(255, 255, 255, 0.6)",
                           }}
                         >
@@ -1164,7 +836,6 @@ const ContactPage = () => {
                       borderColor: "rgb(36, 48, 66)",
                       borderWidth: "1px 0px 0px",
                       borderStyle: "solid",
-                      padding: "1rem 1.25rem",
                     }}
                   >
                     <div className="flex items-start gap-3">
@@ -1188,8 +859,6 @@ const ContactPage = () => {
                         <p
                           className="text-sm font-medium"
                           style={{
-                            fontSize: "14px",
-                            lineHeight: "1.65",
                             color: "rgb(220, 224, 229)",
                           }}
                         >
@@ -1198,9 +867,6 @@ const ContactPage = () => {
                         <p
                           className="text-xs mt-0.5"
                           style={{
-                            marginTop: "0.125rem",
-                            fontSize: "12px",
-                            lineHeight: "1.35",
                             color: "rgb(123, 137, 157)",
                           }}
                         >
@@ -1218,8 +884,6 @@ const ContactPage = () => {
                     borderColor: "rgb(36, 48, 66)",
                     borderWidth: "1px",
                     borderStyle: "solid",
-                    borderRadius: "1rem",
-                    padding: "1.5rem",
                     boxShadow:
                       "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.3) 0px 1px 2px 0px",
                     backgroundColor: "rgb(11, 17, 25)",
@@ -1230,8 +894,6 @@ const ContactPage = () => {
                     style={{
                       fontFamily: '"Space Grotesk", sans-serif',
                       letterSpacing: "-0.02em",
-                      fontSize: "inherit",
-                      marginBottom: "0.25rem",
                       color: "rgb(220, 224, 229)",
                     }}
                   >
@@ -1240,9 +902,6 @@ const ContactPage = () => {
                   <p
                     className="text-xs mb-4"
                     style={{
-                      marginBottom: "1rem",
-                      fontSize: "12px",
-                      lineHeight: "1.35",
                       color: "rgb(123, 137, 157)",
                     }}
                   >
@@ -1261,14 +920,7 @@ const ContactPage = () => {
                         transition: "all 0.2s",
                         color: "rgb(123, 137, 157)",
                         textDecoration: "inherit",
-                        display: "flex",
-                        alignItems: "center",
-                        gap: "0.625rem",
-                        borderRadius: "24px",
                         backgroundColor: "rgba(32, 44, 60, 0.2)",
-                        padding: "0.625rem 1rem",
-                        fontSize: "14px",
-                        lineHeight: "1.65",
                       }}
                     >
                       <div className="w-2 h-2 rounded-full bg-blue-500 opacity-60 group-hover:opacity-100 transition-opacity"></div>
@@ -1302,14 +954,7 @@ const ContactPage = () => {
                         transition: "all 0.2s",
                         color: "rgb(123, 137, 157)",
                         textDecoration: "inherit",
-                        display: "flex",
-                        alignItems: "center",
-                        gap: "0.625rem",
-                        borderRadius: "24px",
                         backgroundColor: "rgba(32, 44, 60, 0.2)",
-                        padding: "0.625rem 1rem",
-                        fontSize: "14px",
-                        lineHeight: "1.65",
                       }}
                     >
                       <div className="w-2 h-2 rounded-full bg-blue-600 opacity-60 group-hover:opacity-100 transition-opacity"></div>
@@ -1343,14 +988,7 @@ const ContactPage = () => {
                         transition: "all 0.2s",
                         color: "rgb(123, 137, 157)",
                         textDecoration: "inherit",
-                        display: "flex",
-                        alignItems: "center",
-                        gap: "0.625rem",
-                        borderRadius: "24px",
                         backgroundColor: "rgba(32, 44, 60, 0.2)",
-                        padding: "0.625rem 1rem",
-                        fontSize: "14px",
-                        lineHeight: "1.65",
                       }}
                     >
                       <div className="w-2 h-2 rounded-full bg-green-500 opacity-60 group-hover:opacity-100 transition-opacity"></div>
@@ -1382,14 +1020,7 @@ const ContactPage = () => {
                         transition: "all 0.2s",
                         color: "rgb(123, 137, 157)",
                         textDecoration: "inherit",
-                        display: "flex",
-                        alignItems: "center",
-                        gap: "0.625rem",
-                        borderRadius: "24px",
                         backgroundColor: "rgba(32, 44, 60, 0.2)",
-                        padding: "0.625rem 1rem",
-                        fontSize: "14px",
-                        lineHeight: "1.65",
                       }}
                     >
                       <div className="w-2 h-2 rounded-full bg-red-500 opacity-60 group-hover:opacity-100 transition-opacity"></div>
@@ -1421,18 +1052,7 @@ const ContactPage = () => {
                       transition: "all 0.2s",
                       color: "rgb(22, 163, 74)",
                       textDecoration: "inherit",
-                      marginTop: "0.75rem",
-                      display: "flex",
-                      width: "100%",
-                      alignItems: "center",
-                      justifyContent: "center",
-                      gap: "0.5rem",
-                      borderRadius: "24px",
                       backgroundColor: "rgba(34, 197, 94, 0.1)",
-                      padding: "0.75rem 1rem",
-                      fontSize: "14px",
-                      lineHeight: "1.65",
-                      fontWeight: 600,
                       borderColor: "rgba(34, 197, 94, 0.2)",
                       borderWidth: "1px",
                       borderStyle: "solid",
@@ -1460,10 +1080,6 @@ const ContactPage = () => {
                 <div
                   className="relative rounded-2xl p-6 overflow-hidden shadow-md"
                   style={{
-                    position: "relative",
-                    overflow: "hidden",
-                    borderRadius: "1rem",
-                    padding: "1.5rem",
                     boxShadow:
                       "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.4) 0px 1px 3px 0px, rgba(0, 0, 0, 0.3) 0px 1px 2px -1px",
                     background:
@@ -1475,10 +1091,6 @@ const ContactPage = () => {
                     <p
                       className="text-xs font-semibold text-white/70 uppercase tracking-widest mb-1"
                       style={{
-                        marginBottom: "0.25rem",
-                        fontSize: "12px",
-                        lineHeight: "1.35",
-                        fontWeight: 600,
                         textTransform: "uppercase",
                         letterSpacing: "0.1em",
                         color: "rgba(255, 255, 255, 0.7)",
@@ -1491,9 +1103,6 @@ const ContactPage = () => {
                       style={{
                         fontFamily: '"Space Grotesk", sans-serif',
                         letterSpacing: "-0.02em",
-                        lineHeight: "1.8",
-                        fontSize: "18px",
-                        marginBottom: "0.5rem",
                         color: "rgb(255, 255, 255)",
                       }}
                     >
@@ -1502,9 +1111,6 @@ const ContactPage = () => {
                     <p
                       className="text-sm text-white/80 mb-5 leading-relaxed"
                       style={{
-                        marginBottom: "1.25rem",
-                        fontSize: "14px",
-                        lineHeight: "1.625",
                         color: "rgba(255, 255, 255, 0.8)",
                       }}
                     >
@@ -1518,16 +1124,7 @@ const ContactPage = () => {
                           transition:
                             "color 0.2s, background-color 0.2s, border-color 0.2s",
                           fontFamily: '"Space Grotesk", "DM Sans", sans-serif',
-                          fontSize: "14px",
-                          fontWeight: 600,
-                          padding: "0.5rem 1rem",
                           backgroundColor: "rgb(255, 255, 255)",
-                          display: "inline-flex",
-                          height: "2.5rem",
-                          alignItems: "center",
-                          justifyContent: "center",
-                          gap: "0.5rem",
-                          borderRadius: "10px",
                           color: "rgb(45, 155, 210)",
                           cursor: "pointer",
                         }}

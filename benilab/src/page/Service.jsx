@@ -1,4 +1,5 @@
 import CTA from "../components/NewsletterSection";
+import { Link } from "react-router-dom";
 import { useApiQuery } from "../hooks/useApi";
 import { serviceApi } from "../services/endpoints";
 import LoadingSpinner from "../components/Common/LoadingSpinner";
@@ -156,15 +157,15 @@ const ServiceSection = ({ service, index }) => {
                 {formatPrice(service.tarif_min)} – {formatPrice(service.tarif_max)} FCFA
               </p>
             </div>
-            <a
-              href="/devis"
+            <Link
+              to="/devis"
               className="inline-flex items-center justify-center h-9 px-4 py-2 bg-[#2D9BD2] text-white hover:bg-[#2D9BD2]/90 font-semibold rounded-md gap-2 text-sm"
             >
               Demander un Devis
               <svg className="lucide lucide-arrow-right h-4 w-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                 <path d="M5 12h14M12 5l7 7-7 7" strokeWidth="2" />
               </svg>
-            </a>
+            </Link>
           </div>
         </div>
 
@@ -243,13 +244,13 @@ const ServicePage = () => {
           {services && services.length > 0 && (
             <div className="flex flex-wrap justify-center gap-3">
               {services.map((item) => (
-                <a
+                <Link
                   key={item.id}
-                  href={`/services#${item.slug}`}
+                  to={`/services#${item.slug}`}
                   className="px-4 py-2 bg-white/8 border border-white/15 rounded-full text-sm text-slate-300 hover:bg-white/15 hover:text-[#2D9BD2] transition-all duration-200"
                 >
                   {item.titre}
-                </a>
+                </Link>
               ))}
             </div>
           )}

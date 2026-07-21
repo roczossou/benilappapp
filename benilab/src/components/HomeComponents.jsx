@@ -1,4 +1,5 @@
 import React from 'react';
+import { Link } from "react-router-dom";
 
 // Section 1: Nos Pôles d'Expertise
 export const ExpertiseSection = () => {
@@ -87,24 +88,24 @@ export const ExpertiseSection = () => {
               </div>
               <h3 className="font-bold text-white text-lg mb-2 font-heading">{pole.title}</h3>
               <p className="text-[#7B899D] text-sm leading-relaxed mb-4">{pole.description}</p>
-              <a href="/contact" className="inline-flex items-center gap-1 text-sm font-semibold text-[#2D9BD2] hover:gap-2 transition-all">
+              <Link to="/contact" className="inline-flex items-center gap-1 text-sm font-semibold text-[#2D9BD2] hover:gap-2 transition-all">
                 En savoir plus
                 <svg className="lucide lucide-arrow-right h-4 w-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                   <path d="M5 12h14M12 5l7 7-7 7" strokeWidth="2" />
                 </svg>
-              </a>
+              </Link>
             </div>
           ))}
         </div>
 
         {/* Bouton */}
         <div className="text-center mt-12">
-          <a href="/contact" className="inline-flex items-center justify-center gap-2 border border-[#2D9BD2] bg-transparent h-11 text-base text-[#2D9BD2] hover:bg-[#2D9BD2] hover:text-white font-semibold rounded-xl px-8 transition-all">
+          <Link to="/contact" className="inline-flex items-center justify-center gap-2 border border-[#2D9BD2] bg-transparent h-11 text-base text-[#2D9BD2] hover:bg-[#2D9BD2] hover:text-white font-semibold rounded-xl px-8 transition-all">
             Découvrir nos 5 pôles
             <svg className="lucide lucide-chevron-right h-5 w-5 ml-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
               <path d="m9 18 6-6-6-6" strokeWidth="2" />
             </svg>
-          </a>
+          </Link>
         </div>
       </div>
     </section>
@@ -195,9 +196,9 @@ export const FormationsSection = () => {
                 {/* Prix et bouton */}
                 <div className="flex items-center justify-between pt-3 border-t border-[#202C3C]">
                   <span className="text-xl font-bold text-[#2D9BD2] font-heading">{formation.price}</span>
-                  <a href="/contact" className="inline-flex items-center justify-center h-8 px-3 text-xs bg-[#2D9BD2] text-white hover:bg-[#2D9BD2]/90 font-semibold rounded-lg transition-colors">
+                  <Link to="/contact" className="inline-flex items-center justify-center h-8 px-3 text-xs bg-[#2D9BD2] text-white hover:bg-[#2D9BD2]/90 font-semibold rounded-lg transition-colors">
                     S'inscrire
-                  </a>
+                  </Link>
                 </div>
               </div>
             </div>
@@ -206,12 +207,12 @@ export const FormationsSection = () => {
 
         {/* Bouton */}
         <div className="text-center mt-12">
-          <a href="/contact" className="inline-flex items-center justify-center gap-2 h-11 text-base bg-[#28BD5F] text-white hover:bg-[#28BD5F]/90 font-semibold rounded-xl px-8 transition-colors">
+          <Link to="/contact" className="inline-flex items-center justify-center gap-2 h-11 text-base bg-[#28BD5F] text-white hover:bg-[#28BD5F]/90 font-semibold rounded-xl px-8 transition-colors">
             <svg className="lucide lucide-graduation-cap h-5 w-5 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
               <path d="M21.42 10.922a1 1 0 0 0-.019-1.838L12.83 5.18a2 2 0 0 0-1.66 0L2.6 9.08a1 1 0 0 0 0 1.832l8.57 3.908a2 2 0 0 0 1.66 0zM22 10v6M6 12.5V16a6 3 0 0 0 12 0v-3.5" strokeWidth="2" />
             </svg>
             Voir tous les programmes
-          </a>
+          </Link>
         </div>
       </div>
     </section>
@@ -328,12 +329,12 @@ export const ProjetsSection = () => {
 
         {/* Bouton */}
         <div className="text-center mt-12">
-          <a href="/contact" className="inline-flex items-center justify-center gap-2 border border-[#2D9BD2] bg-transparent h-11 text-base text-[#2D9BD2] hover:bg-[#2D9BD2] hover:text-white font-semibold rounded-xl px-8 transition-all">
+          <Link to="/contact" className="inline-flex items-center justify-center gap-2 border border-[#2D9BD2] bg-transparent h-11 text-base text-[#2D9BD2] hover:bg-[#2D9BD2] hover:text-white font-semibold rounded-xl px-8 transition-all">
             En savoir plus sur l'impact
             <svg className="lucide lucide-arrow-right h-5 w-5 ml-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
               <path d="M5 12h14M12 5l7 7-7 7" strokeWidth="2" />
             </svg>
-          </a>
+          </Link>
         </div>
       </div>
     </section>

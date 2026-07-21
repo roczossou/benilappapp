@@ -1,4 +1,5 @@
 import CTA from "../components/NewsletterSection";
+import { Link } from "react-router-dom";
 import { useApiQuery } from "../hooks/useApi";
 import { pageApi } from "../services/endpoints";
 import LoadingSpinner from "../components/Common/LoadingSpinner";
@@ -159,15 +160,15 @@ const PoleSection = ({ pole, isReversed }) => {
                 {pole.cible}
               </p>
             </div>
-            <a
-              href="/contact"
+            <Link
+              to="/contact"
               className="inline-flex items-center justify-center h-9 px-4 py-2 bg-[#2D9BD2] text-white hover:bg-[#2D9BD2]/90 font-semibold rounded-md gap-2 text-sm"
             >
               Nous Contacter
               <svg className="h-4 w-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                 <path d="M5 12h14M12 5l7 7-7 7" strokeWidth="2" />
               </svg>
-            </a>
+            </Link>
           </div>
         </div>
         <div className={isReversed ? "lg:order-1" : ""}>

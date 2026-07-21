@@ -1,4 +1,5 @@
 import React, { useState, useMemo } from "react";
+import { Link } from "react-router-dom";
 import CTA from "../components/NewsletterSection";
 import { projetApi } from "../services/endpoints";
 import { useApiQuery } from "../hooks/useApi";
@@ -389,7 +390,7 @@ const ProjetsPage = () => {
                       <span className="text-xs text-[#7B899D]">
                         {projet.secteur}
                       </span>
-                      <a href="/contact" className="inline-flex items-center gap-1 text-xs font-semibold text-[#2D9BD2] hover:underline">
+                      <Link to="/contact" className="inline-flex items-center gap-1 text-xs font-semibold text-[#2D9BD2] hover:underline">
                         En savoir plus{" "}
                         <svg
                           className="h-3 w-3"
@@ -404,7 +405,7 @@ const ProjetsPage = () => {
                             d="M5 12h14M12 5l7 7-7 7"
                           />
                         </svg>
-                      </a>
+                      </Link>
                     </div>
                   </div>
                 </div>

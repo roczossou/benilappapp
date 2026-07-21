@@ -1,4 +1,5 @@
 import React, { useState } from "react";
+import { Link } from "react-router-dom";
 import { AllSections } from "../components/HomeComponents";
 import CTA from "../components/NewsletterSection";
 
@@ -29,7 +30,7 @@ const HomePage = () => {
 
             {/* Titre principal */}
             <h1 className="text-5xl sm:text-6xl lg:text-7xl font-bold text-white leading-tight tracking-tight mb-6">
-              L'Écosystème d'Innovation
+              L'Écosystème d'Innovation{" "}
               <br className="hidden sm:block" />
               <span className="bg-linear-to-r from-[#F97015] to-[#F99E1F] bg-clip-text text-transparent">
                 Numérique & Entrepreneurial
@@ -44,8 +45,8 @@ const HomePage = () => {
 
             {/* Boutons CTA */}
             <div className="flex flex-col sm:flex-row items-center justify-center gap-4 mb-16">
-              <a
-                href="/programmes"
+              <Link
+                to="/programmes"
                 className="inline-flex items-center justify-center whitespace-nowrap transition-colors h-11 bg-[#2D9BD2] text-white hover:bg-[#2D9BD2]/90 shadow-lg font-semibold px-8 py-3 rounded-xl text-base animate-pulse"
               >
                 <svg
@@ -60,9 +61,9 @@ const HomePage = () => {
                   ></path>
                 </svg>
                 Nos Programmes
-              </a>
-              <a
-                href="/a-propos"
+              </Link>
+              <Link
+                to="/a-propos"
                 className="inline-flex items-center justify-center whitespace-nowrap transition-colors border border-white/20 text-white bg-white/8 hover:bg-white/15 backdrop-blur-sm font-semibold px-8 py-3 rounded-xl text-base"
               >
                 Découvrir BENILAB
@@ -74,7 +75,7 @@ const HomePage = () => {
                 >
                   <path d="M5 12h14M12 5l7 7-7 7" strokeWidth="2"></path>
                 </svg>
-              </a>
+              </Link>
             </div>
 
             {/* Statistiques */}
